@@ -26,9 +26,9 @@ python game.py
 | `--cols` | 盘面列数 | 10 |
 
 ```bash
-python game.py                          # 默认 8×10
-python game.py --rows 10 --cols 12      # 自定义 10×12
-python game.py --rows 6 --cols 8        # 自定义 6×8
+python game.py                          # 默认 8x10
+python game.py --rows 10 --cols 12      # 自定义 10x12
+python game.py --rows 6 --cols 8        # 自定义 6x8
 ```
 
 > 行数 x 列数必须为偶数。
@@ -38,8 +38,8 @@ python game.py --rows 6 --cols 8        # 自定义 6×8
 | 操作 | 说明 |
 |------|------|
 | 鼠标左键 | 选择/消除方块 |
-| `R` | 重新开始 |
-| `H` | 提示（高亮一对可消除的方块） |
+| `Alt+R` | 重新开始 |
+| `Alt+H` | 提示（高亮一对可消除的方块） |
 | `ESC` | 退出游戏 |
 
 ## 游戏规则
@@ -49,6 +49,10 @@ python game.py --rows 6 --cols 8        # 自定义 6×8
 3. 消除后得分 +10
 4. 当没有可消除的配对时，自动洗牌重排剩余方块
 5. 消除全部方块即为通关
+
+## 打包为 EXE
+
+双击运行 `build.bat`，打包完成后在 `dist/` 目录生成 `lianliankan.exe`。
 
 ## 环境要求
 

@@ -18,8 +18,12 @@ venv/Scripts/python game.py                         # default 8×10 board
 venv/Scripts/python game.py --rows 10 --cols 12     # custom size
 
 # Controls
-R = restart, H = hint, ESC = quit, Mouse = select cells
+Alt+R = restart, Alt+H = hint, ESC = quit, Mouse = select cells
 ```
+
+## Packaging
+
+Run `build.bat` to build a standalone exe via PyInstaller. Output: `dist/lianliankan.exe`.
 
 ## Architecture
 
@@ -39,6 +43,6 @@ Everything lives in `game.py`. Key sections:
 
 ## Game Mechanics
 
-- No-match auto-shuffle: after each elimination or H key press, if no valid pairs remain, remaining letters are shuffled in-place and a message is shown.
+- No-match auto-shuffle: after each elimination or Alt+H key press, if no valid pairs remain, remaining letters are shuffled in-place and a message is shown.
 - Board must have even number of cells (`rows * cols % 2 == 0`).
 - Path animation displays for 0.4 seconds after successful match.
